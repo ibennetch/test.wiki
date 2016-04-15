@@ -1,0 +1,3 @@
+Welcome to the test wiki!
+
+This page is converted to Asciidoc from the https://mediawiki.org[Mediawiki] test page.
