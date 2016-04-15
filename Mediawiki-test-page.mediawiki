@@ -1,0 +1,3 @@
+Welcome to the test wiki!
+
+This page is a [http://mediawiki.org Mediawiki] test page.
