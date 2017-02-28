@@ -1,5 +1,8 @@
 This page will test linking to headings.
 
+On this page:
+[Third](#third)
+
 # First heading
 
 
